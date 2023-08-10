@@ -1,30 +1,37 @@
 Welcome to the VeloMateApp wiki!
 
-
 VeloMateApp/
 |-- assets/
 |   |-- images/
 |   |-- fonts/
+
 |-- src/
 |   |-- components/
 |   |   |-- Header/
 |   |   |-- EventCard/
 |   |   |-- UserProfile/
+
 |   |-- screens/
 |   |   |-- HomeScreen/
 |   |   |-- EventDetailsScreen/
 |   |   |-- UserProfileScreen/
+
 |   |-- navigation/
 |   |   |-- AppNavigator.js
 |   |   |-- MainNavigator.js
 |   |   |-- AuthNavigator.js
+
 |   |-- services/
 |   |   |-- ApiService.js
 |   |   |-- AuthService.js
+
 |   |-- utils/
 |   |   |-- helpers.js
+
 |-- App.js
+
 |-- package.json
+
 
 
 Packete:
